@@ -4972,5 +4972,199 @@
     "total_marks": 13,
     "weighted_sum": 38,
     "overall_difficulty": 2.92
+  },
+  {
+    "filename": "2026_9478H2_P2_q1.pdf",
+    "parts": [
+      {"part": "(a)", "description": "Explain why resultant force does not change speed", "level": 2, "marks": 2, "weighted_score": 4},
+      {"part": "(b)(i)", "description": "Draw labelled force arrows on ball", "level": 3, "marks": 1, "weighted_score": 3},
+      {"part": "(b)(ii)", "description": "Show that angle theta is 37 degrees", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(b)(iii)", "description": "Determine centripetal acceleration of ball", "level": 4, "marks": 3, "weighted_score": 12},
+      {"part": "(b)(iv)", "description": "Show that radius R is 0.18 m", "level": 3, "marks": 1, "weighted_score": 3},
+      {"part": "(b)(v)", "description": "Calculate speed of ball", "level": 3, "marks": 2, "weighted_score": 6}
+    ],
+    "total_marks": 11,
+    "weighted_sum": 36,
+    "overall_difficulty": 3.27
+  },
+  {
+    "filename": "2026_9478H2_P2_q2.pdf",
+    "parts": [
+      {"part": "(a)", "description": "State meaning of coherent waves", "level": 1, "marks": 1, "weighted_score": 1},
+      {"part": "(b)(i)", "description": "Indicate four other maxima positions on screen", "level": 4, "marks": 3, "weighted_score": 12},
+      {"part": "(b)(ii)", "description": "Calculate wavelength of light in nm", "level": 4, "marks": 3, "weighted_score": 12}
+    ],
+    "total_marks": 7,
+    "weighted_sum": 25,
+    "overall_difficulty": 3.57
+  },
+  {
+    "filename": "2026_9478H2_P2_q3.pdf",
+    "parts": [
+      {"part": "(a)", "description": "State meaning of internal energy of system", "level": 1, "marks": 2, "weighted_score": 2},
+      {"part": "(b)(i)", "description": "Show number of molecules is 1.7e24", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(b)(ii)", "description": "Calculate mean translational kinetic energy of molecule", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(b)(iii)", "description": "Determine internal energy U and explain reasoning", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(c)(i)", "description": "Determine work done on gas in change AB", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(c)(ii)", "description": "Complete table of thermodynamic quantities in terms of U and W", "level": 5, "marks": 4, "weighted_score": 20}
+    ],
+    "total_marks": 14,
+    "weighted_sum": 48,
+    "overall_difficulty": 3.43
+  },
+  {
+    "filename": "2026_9478H2_P2_q4.pdf",
+    "parts": [
+      {"part": "(a)", "description": "Define magnetic flux", "level": 1, "marks": 1, "weighted_score": 1},
+      {"part": "(b)", "description": "Calculate magnetic flux density inside solenoid", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(c)(i)", "description": "Calculate maximum magnetic flux linkage through small coil", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(c)(ii)", "description": "Determine maximum induced e.m.f. using current-time graph", "level": 4, "marks": 3, "weighted_score": 12},
+      {"part": "(c)(iii)", "description": "Sketch variation of induced e.m.f. with time", "level": 4, "marks": 3, "weighted_score": 12}
+    ],
+    "total_marks": 11,
+    "weighted_sum": 37,
+    "overall_difficulty": 3.36
+  },
+  {
+    "filename": "2026_9478H2_P2_q5.pdf",
+    "parts": [
+      {"part": "(a)", "description": "State meaning of symbols m and L", "level": 1, "marks": 2, "weighted_score": 2},
+      {"part": "(b)", "description": "State meaning of ground state", "level": 1, "marks": 1, "weighted_score": 1},
+      {"part": "(c)", "description": "Determine width L of potential well", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(d)(i)", "description": "Determine wavelength of absorbed electromagnetic radiation", "level": 4, "marks": 4, "weighted_score": 16},
+      {"part": "(d)(ii)", "description": "Draw standing wave for first excited state", "level": 2, "marks": 1, "weighted_score": 2}
+    ],
+    "total_marks": 10,
+    "weighted_sum": 27,
+    "overall_difficulty": 2.7
+  },
+  {
+    "filename": "2026_9478H2_P2_q6.pdf",
+    "parts": [
+      {"part": "(a)(i)", "description": "State relation between force and momentum", "level": 1, "marks": 1, "weighted_score": 1},
+      {"part": "(a)(ii)", "description": "Explain forward thrust using momentum", "level": 2, "marks": 2, "weighted_score": 4},
+      {"part": "(b)(i)", "description": "Show exhaust gases are ejected at 4410 m/s", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(b)(ii)", "description": "Show each engine ejects exhaust at 38.2 kg/s", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(b)(iii)", "description": "Calculate total thrust force exerted by four engines", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(c)", "description": "Suggest with reason whether energy assumption is valid", "level": 5, "marks": 1, "weighted_score": 5},
+      {"part": "(d)(i)", "description": "Show lift coefficient k is dimensionless", "level": 3, "marks": 1, "weighted_score": 3},
+      {"part": "(d)(ii)", "description": "Determine actual runway length used at sea-level from graph", "level": 4, "marks": 1, "weighted_score": 4},
+      {"part": "(d)(iii)", "description": "Calculate acceleration of fully loaded A380", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(e)(i)", "description": "Calculate speed at which A380 leaves runway", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(e)(ii)", "description": "Determine lift coefficient k during take-off", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(f)", "description": "Explain effect of altitude on required runway length", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(g)", "description": "Suggest two reasons why landing speeds are lower", "level": 5, "marks": 2, "weighted_score": 10}
+    ],
+    "total_marks": 22,
+    "weighted_sum": 77,
+    "overall_difficulty": 3.5
+  },
+  {
+    "filename": "2026_9478H2_P3_q1.pdf",
+    "parts": [
+      {"part": "(a)", "description": "State Newton's law of gravitation", "level": 1, "marks": 2, "weighted_score": 2},
+      {"part": "(b)(i)", "description": "Calculate gravitational potential above planet surface", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(b)(ii)", "description": "Calculate impact speed of falling object", "level": 4, "marks": 3, "weighted_score": 12}
+    ],
+    "total_marks": 7,
+    "weighted_sum": 20,
+    "overall_difficulty": 2.86
+  },
+  {
+    "filename": "2026_9478H2_P3_q2.pdf",
+    "parts": [
+      {"part": "(a)", "description": "Define capacitance", "level": 1, "marks": 1, "weighted_score": 1},
+      {"part": "(b)(i)", "description": "Show energy stored in capacitor is 5.0 mJ", "level": 3, "marks": 1, "weighted_score": 3},
+      {"part": "(b)(ii)", "description": "Calculate potential difference across parallel capacitors", "level": 4, "marks": 4, "weighted_score": 16},
+      {"part": "(b)(iii)", "description": "Calculate total energy stored in parallel capacitors", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(b)(iv)", "description": "Explain difference in stored electrical energy", "level": 2, "marks": 1, "weighted_score": 2}
+    ],
+    "total_marks": 9,
+    "weighted_sum": 28,
+    "overall_difficulty": 3.11
+  },
+  {
+    "filename": "2026_9478H2_P3_q3.pdf",
+    "parts": [
+      {"part": "(a)", "description": "Show pendulum period equation is homogeneous", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(b)(i)", "description": "Calculate angular frequency of pendulum oscillations", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(b)(ii)", "description": "Calculate maximum speed of oscillating bob", "level": 3, "marks": 3, "weighted_score": 9},
+      {"part": "(c)", "description": "Compare maximum kinetic energy when amplitude is halved", "level": 4, "marks": 3, "weighted_score": 12}
+    ],
+    "total_marks": 10,
+    "weighted_sum": 33,
+    "overall_difficulty": 3.3
+  },
+  {
+    "filename": "2026_9478H2_P3_q4.pdf",
+    "parts": [
+      {"part": "(a)", "description": "State principle of superposition", "level": 1, "marks": 2, "weighted_score": 2},
+      {"part": "(b)(i)", "description": "Draw second progressive wave on displacement graph", "level": 4, "marks": 3, "weighted_score": 12},
+      {"part": "(b)(ii)", "description": "Calculate maximum displacement of air particle", "level": 3, "marks": 1, "weighted_score": 3},
+      {"part": "(b)(iii)", "description": "Mark pressure antinode on distance axis", "level": 4, "marks": 1, "weighted_score": 4},
+      {"part": "(c)(i)", "description": "Calculate frequency of emitted sound wave", "level": 3, "marks": 3, "weighted_score": 9},
+      {"part": "(c)(ii)", "description": "Explain variation in minimum standing wave amplitude", "level": 4, "marks": 3, "weighted_score": 12}
+    ],
+    "total_marks": 13,
+    "weighted_sum": 42,
+    "overall_difficulty": 3.23
+  },
+  {
+    "filename": "2026_9478H2_P3_q5.pdf",
+    "parts": [
+      {"part": "(a)", "description": "Define magnetic flux density", "level": 1, "marks": 1, "weighted_score": 1},
+      {"part": "(b)(i)", "description": "Label N and S poles of magnet", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(b)(ii)", "description": "Calculate magnetic flux density B using moments", "level": 4, "marks": 3, "weighted_score": 12},
+      {"part": "(c)", "description": "State and explain effect of increasing resistance", "level": 4, "marks": 2, "weighted_score": 8}
+    ],
+    "total_marks": 8,
+    "weighted_sum": 27,
+    "overall_difficulty": 3.38
+  },
+  {
+    "filename": "2026_9478H2_P3_q6.pdf",
+    "parts": [
+      {"part": "(a)", "description": "Sketch variation of potential difference with plate separation", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(b)", "description": "Sketch variation of fringe separation with slit separation", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(c)", "description": "Sketch variation of cyclotron period with particle speed", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(d)", "description": "Sketch variation of de Broglie wavelength with kinetic energy", "level": 4, "marks": 2, "weighted_score": 8}
+    ],
+    "total_marks": 8,
+    "weighted_sum": 32,
+    "overall_difficulty": 4.0
+  },
+  {
+    "filename": "2026_9478H2_P3_q7.pdf",
+    "parts": [
+      {"part": "(a)", "description": "Distinguish e.m.f. and p.d. using energy considerations", "level": 2, "marks": 2, "weighted_score": 4},
+      {"part": "(b)", "description": "Show internal resistance of each cell is 2.0 ohms", "level": 4, "marks": 3, "weighted_score": 12},
+      {"part": "(c)(i)", "description": "Calculate power transferred by resistor A", "level": 4, "marks": 3, "weighted_score": 12},
+      {"part": "(c)(ii)", "description": "State and explain change in power of resistor A", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(d)(i)", "description": "State meaning of r.m.s. alternating current", "level": 1, "marks": 2, "weighted_score": 2},
+      {"part": "(d)(ii)", "description": "Sketch sinusoidal current variation on grid", "level": 3, "marks": 3, "weighted_score": 9},
+      {"part": "(d)(iii)", "description": "Compare r.m.s. values of sinusoidal and square currents", "level": 4, "marks": 2, "weighted_score": 8},
+      {"part": "(d)(iv)", "description": "Sketch secondary load current waveform for transformer", "level": 5, "marks": 3, "weighted_score": 15}
+    ],
+    "total_marks": 20,
+    "weighted_sum": 70,
+    "overall_difficulty": 3.5
+  },
+  {
+    "filename": "2026_9478H2_P3_q8.pdf",
+    "parts": [
+      {"part": "(a)(i)", "description": "Derive pressure exerted by single rebounding gas particle", "level": 5, "marks": 4, "weighted_score": 20},
+      {"part": "(a)(ii)", "description": "Derive kinetic theory ideal gas pressure equation", "level": 5, "marks": 2, "weighted_score": 10},
+      {"part": "(b)", "description": "Calculate root-mean-square speed of helium-4 atoms", "level": 3, "marks": 4, "weighted_score": 12},
+      {"part": "(c)(i)", "description": "State melting point of substance A from graph", "level": 1, "marks": 1, "weighted_score": 1},
+      {"part": "(c)(ii)", "description": "Explain how graph shows similar specific heat capacities", "level": 4, "marks": 1, "weighted_score": 4},
+      {"part": "(c)(iii)", "description": "Calculate heater power transferred to solid sample", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(c)(iv)", "description": "Calculate specific latent heat of fusion with unit", "level": 3, "marks": 2, "weighted_score": 6},
+      {"part": "(c)(v)", "description": "Compare and explain internal energies during melting", "level": 2, "marks": 2, "weighted_score": 4},
+      {"part": "(d)", "description": "Sketch heating curve for substance B on graph", "level": 4, "marks": 2, "weighted_score": 8}
+    ],
+    "total_marks": 20,
+    "weighted_sum": 71,
+    "overall_difficulty": 3.55
   }
 ]
+
